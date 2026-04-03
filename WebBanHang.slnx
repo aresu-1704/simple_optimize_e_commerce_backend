@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="WebBanHang.Application/WebBanHang.Application.csproj" />
+  <Project Path="WebBanHang.Domain/WebBanHang.Domain.csproj" />
+  <Project Path="WebBanHang.Infrastructure/WebBanHang.Infrastructure.csproj" />
+  <Project Path="WebBanHang.API/WebBanHang.API.csproj" />
+</Solution>
